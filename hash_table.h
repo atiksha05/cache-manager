@@ -7,11 +7,13 @@
  * @date 2025-01-11 Modified by hhui; added calculateHashCode, updated method signatures
  * @date 2025-01-16 Modified by hhui; created separate node structure file
  * @date 2025-06-05 Modified by H. Hui; added additional doxygen style comments
+ * @date 2025-10-15 Modified by FNU Atiksha & Vihaan Shah; added iostream include for inline constructor
  */
 
 #ifndef _HASH_TABLE
 #define _HASH_TABLE
 
+#include <iostream>
 #include "hash_node.h"
 
  /**
